@@ -1,14 +1,20 @@
 {
-    "name": "backend",
-    "version": "1.0.0",
-    "main": "server.js",
-    "scripts": { "start": "node server.js" },
-    "dependencies": {
-          "@google/genai": "^1.0.1",
-          "cors": "^2.8.5",
-          "dotenv": "^16.0.3",
-          "express": "^4.18.2",
-          "nodemailer": "^6.9.7",
-          "dotenvx": "^0.38.0"
-    }
+  "name": "awi-backend",
+  "version": "2.0.0",
+  "description": "AWI 2.0 — Asistente conversacional inteligente de Darwin Quevedo (Gemini 2.5 Flash + Catálogo 2027)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/server.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "nodemailer": "^6.9.16"
+  }
 }
