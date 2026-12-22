@@ -1,0 +1,400 @@
+{
+  "version": "2027.1",
+  "updatedAt": "2026-12-22",
+  "owner": {
+    "name": "Darwin Quevedo",
+    "company": "Consultoría Empresarial DQ, C.A.",
+    "role": "Consultor · Conferencista Internacional · Profesor · Autor",
+    "experienceYears": "20+",
+    "website": "https://darwinquevedo.com",
+    "whatsapp": "+58 412-9384686",
+    "whatsappUrl": "https://wa.me/584129384686",
+    "email": "ceo@darwinquevedo.com",
+    "backupEmail": "consultoriaedq@gmail.com",
+    "contactUrl": "https://darwinquevedo.com/contacto/",
+    "aboutUrl": "https://darwinquevedo.com/acerca/",
+    "telegramUrl": "https://darwinquevedo.com/canal-telegram/",
+    "certificateVerifyUrl": "https://darwinquevedo.com/verificar-certificado/",
+    "linkedinUrl": "https://www.linkedin.com/in/darwinquevedo/",
+    "newsletterUrl": "https://www.linkedin.com/newsletters/innovaci%C3%B3n-sector-seguros-7020806219002966016/",
+    "newsletterEditions": "100+",
+    "credentials": [
+      "Magíster en Gerencia Financiera, Licenciado en Administración y Diplomado en Gerencia de Seguros (Cum Laude)",
+      "Formación especializada en prevención e investigación de fraude en el NICB (EE. UU.) y miembro de Auditool",
+      "Autor de 3 libros publicados en Amazon: IndelegAble IA, ConfIAble y VerificAble",
+      "Conferencista y profesor invitado en Venezuela, EE. UU. (Miami), Panamá, Costa Rica, Ecuador, Guatemala y República Dominicana"
+    ]
+  },
+  "services": {
+    "url": "https://darwinquevedo.com/servicios/",
+    "core": [
+      {
+        "id": "consultoria-riesgos",
+        "code": "01",
+        "title": "Consultoría Estratégica y Gestión de Riesgos",
+        "summary": "Evaluación integral de riesgo corporativo, mapas de procesos, estructuras organizativas, revisión estratégica de contratos y planificación financiera sostenible."
+      },
+      {
+        "id": "auditoria-control",
+        "code": "02",
+        "title": "Auditoría Estratégica y Control Interno",
+        "summary": "Auditoría financiera, operativa, proactiva y de cumplimiento normativo (venezolano e internacional), evaluación de riesgo de fraude y diagnósticos exprés para alta gerencia."
+      },
+      {
+        "id": "formacion-incompany",
+        "code": "03",
+        "title": "Formación Ejecutiva y Programas In-Company",
+        "summary": "Programas a medida presenciales, online en vivo o híbridos en auditoría, control interno, riesgos, cumplimiento, prevención de fraude e InsurTech con IA aplicada."
+      },
+      {
+        "id": "proyectos-estrategicos",
+        "code": "04",
+        "title": "Desarrollo y Supervisión de Proyectos Estratégicos",
+        "summary": "Transformación digital, automatización, seguimiento con KPIs ejecutivos, evaluación de proveedores y mentoría a equipos InsurTech."
+      },
+      {
+        "id": "reclutamiento-talento",
+        "code": "05",
+        "title": "Reclutamiento y Selección de Personal",
+        "summary": "Definición de perfiles por competencias, búsqueda y entrevistas estructuradas para cargos técnicos y directivos del sector asegurador y financiero."
+      }
+    ],
+    "vanguard2027": [
+      {
+        "id": "reportes-tendencias",
+        "title": "Reportes Ejecutivos de Tendencias e Innovación",
+        "summary": "Informes especializados sobre tendencias emergentes, InsurTech, IA y riesgos del mercado asegurador regional."
+      },
+      {
+        "id": "madurez-ciberseguridad",
+        "title": "Diagnóstico de Madurez Digital y Ciberseguridad",
+        "summary": "Evaluación de capacidades digitales y postura de ciberseguridad para aseguradoras, sociedades de corretaje y empresas financieras."
+      },
+      {
+        "id": "consultoria-ia-seguros",
+        "title": "Consultoría en IA Aplicada a Seguros",
+        "summary": "Hoja de ruta, gobierno y casos de uso prácticos de IA en suscripción, siniestros, fraude, atención y productividad."
+      },
+      {
+        "id": "fraude-con-ia",
+        "title": "Prevención y Detección de Fraude con IA",
+        "summary": "Metodologías antifraude en salud, automóvil, vida y patrimoniales frente a esquemas tradicionales, deepfakes y evidencia sintética."
+      },
+      {
+        "id": "estrategia-insurtech",
+        "title": "Estrategia InsurTech y Transformación Digital",
+        "summary": "Diseño de canales digitales, alianzas tecnológicas, seguros embebidos, bancaseguros y microseguros."
+      }
+    ]
+  },
+  "courses": {
+    "url": "https://darwinquevedo.com/cursos/",
+    "totalPrograms": 39,
+    "rating": "4,9/5",
+    "evaluations": 681,
+    "breakdown": {
+      "corporateInCompany": 20,
+      "conferences": 4,
+      "academiaDq2027": 7,
+      "udemySelfPaced": 8
+    },
+    "udemyProfileUrl": "https://www.udemy.com/user/darwin-antonio-quevedo-quintero/",
+    "udemy": [
+      {
+        "id": "udemy-deepfakes",
+        "title": "Fraude con Deepfakes e IA: Detección y Prevención",
+        "badge": "NUEVO",
+        "details": "23 clases · 1 h 38 min · 2 role plays interactivos con IA",
+        "summary": "Reconoce fraudes con clonación de voz, video, fotografías de siniestros alteradas e identidades sintéticas, y aplica controles prácticos en seguros, banca y empresas.",
+        "topics": ["fraude", "deepfake", "ia", "voz", "siniestros", "banca", "seguros"],
+        "url": "https://www.udemy.com/course/fraude-con-deepfakes-e-ia-deteccion-y-prevencion/"
+      },
+      {
+        "id": "udemy-riesgos-digitales",
+        "title": "Gestión de Riesgos Digitales en Tecnologías Emergentes",
+        "details": "27 clases · 2 h 38 min · Incluye 9 herramientas descargables",
+        "summary": "Evalúa, mitiga y gobierna riesgos de IA, IoT y nube con ISO 27001, NIST CSF 2.0 y el Reglamento Europeo de IA (AI Act).",
+        "topics": ["riesgos", "ciberseguridad", "ia", "iso 27001", "nist", "gobierno", "auditoria"],
+        "url": "https://www.udemy.com/course/gestion-de-riesgos-digitales-en-tecnologias-emergentes/"
+      },
+      {
+        "id": "udemy-fraude-datos",
+        "title": "La prevención del fraude organizacional y el uso de datos",
+        "details": "25 clases · 39 min · 410+ reseñas",
+        "summary": "Detección de anomalías, análisis de datos, control interno e IA aplicada para prevenir el fraude organizacional en 2027.",
+        "topics": ["fraude", "datos", "analitica", "control interno", "auditoria"],
+        "url": "https://www.udemy.com/course/la-prevencion-del-fraude-organizacional-y-el-uso-de-datos/"
+      },
+      {
+        "id": "udemy-insurtech",
+        "title": "Introducción a la Insurtech",
+        "details": "23 clases · 1 hora · Valoración 4,5/5",
+        "summary": "Conceptos clave, modelos de negocio y tendencias tecnológicas que están redefiniendo el sector asegurador.",
+        "topics": ["insurtech", "innovacion", "tecnologia", "seguros", "transformacion digital"],
+        "url": "https://www.udemy.com/course/introduccion-a-la-insurtech/"
+      },
+      {
+        "id": "udemy-resiliencia",
+        "title": "Resiliencia Tecnológica y Estrategias de Innovación",
+        "details": "17 clases · 43 min · Todos los niveles",
+        "summary": "Pierde el miedo a la IA y convierte la adaptación tecnológica en ventaja competitiva profesional, sin tecnicismos.",
+        "topics": ["resiliencia", "innovacion", "liderazgo", "cultura", "cambio", "ia"],
+        "url": "https://www.udemy.com/course/resiliencia-tecnologica-y-estrategias-de-innovacion/"
+      },
+      {
+        "id": "udemy-ia-ml-seguros",
+        "title": "Inteligencia Artificial y Machine Learning en Seguros",
+        "details": "17 clases · 1 hora · Principiante",
+        "summary": "Cómo la IA y el Machine Learning transforman suscripción, tarificación, siniestros, fraude y atención en seguros.",
+        "topics": ["ia", "machine learning", "seguros", "suscripcion", "siniestros"],
+        "url": "https://www.udemy.com/course/inteligencia-artificial-y-machine-learning-en-seguros/"
+      },
+      {
+        "id": "udemy-fraude-seguros",
+        "title": "Prevención y Detección de Fraude en el Sector de Seguros",
+        "details": "10 clases · 1 hora · Valoración 4,5/5",
+        "summary": "Tipologías de fraude asegurador, banderas rojas operativas, análisis de reclamos sospechosos y cultura preventiva.",
+        "topics": ["fraude", "seguros", "siniestros", "reclamos", "banderas rojas"],
+        "url": "https://www.udemy.com/course/prevencion-y-deteccion-de-fraude-en-el-sector-de-seguros/"
+      },
+      {
+        "id": "udemy-corrupcion",
+        "title": "La Corrupción, un fenómeno social",
+        "details": "17 clases · 43 min · Valoración 4,8/5",
+        "summary": "Análisis de las raíces, impacto institucional y prevención de la corrupción en organizaciones y sociedad.",
+        "topics": ["corrupcion", "etica", "cumplimiento", "transparencia"],
+        "url": "https://www.udemy.com/course/la-corrupcion-un-fenomeno-social/"
+      }
+    ],
+    "liveCohorts2027": [
+      {
+        "id": "cohorte-ia-corredor",
+        "title": "Curso IA Aplicada al Corredor de Seguros",
+        "status": "Lista de espera prioritaria · Próxima Cohorte 2027 (la cohorte nov-dic 2026 ya concluyó)",
+        "duration": "20 horas académicas · 5 clases prácticas en vivo por Google Meet + aula Google Classroom",
+        "referencePriceUsd": 100,
+        "summary": "Uso práctico de ChatGPT, Gemini, Copilot y Claude para cotizar, analizar condicionados y exclusiones, automatizar gestión comercial, crear agentes y armar tableros para corredurías. Disponible también en edición privada In-Company.",
+        "url": "https://darwinquevedo.com/curso-ia-corredor-online/",
+        "waitlistWhatsappText": "Hola Darwin, quiero unirme a la lista de espera prioritaria 2027 del Curso IA Aplicada al Corredor de Seguros"
+      },
+      {
+        "id": "cohorte-bancaseguros",
+        "title": "Canales Alternativos de Comercialización: Bancaseguros",
+        "status": "Programado para 2027 · Fechas por anunciar",
+        "duration": "16 horas académicas · Modalidad online en vivo o In-Company",
+        "summary": "Diseño, alianzas, regulación y operación comercial de bancaseguros, retail y canales masivos.",
+        "url": "https://darwinquevedo.com/cursos/#academia",
+        "waitlistWhatsappText": "Hola Darwin, quiero información de la próxima edición 2027 de Canales Alternativos y Bancaseguros"
+      },
+      {
+        "id": "diplomado-ius-2027",
+        "title": "Diplomado en Inteligencia Artificial Aplicada a la Industria Aseguradora (IUS)",
+        "status": "Cohortes 2026 concluidas · Lista de interés abierta para edición 2027",
+        "duration": "Programa diplomado certificado junto al Instituto Universitario de Seguros",
+        "summary": "Formación integral en IA aplicada a toda la cadena de valor aseguradora.",
+        "url": "https://darwinquevedo.com/cursos/",
+        "waitlistWhatsappText": "Hola Darwin, quiero información de la próxima cohorte 2027 del Diplomado en IA Aplicada a la Industria Aseguradora"
+      }
+    ],
+    "academiaDq2027": [
+      "Canales Alternativos de Distribución en Seguros (Bancaseguros, retail, alianzas y canales digitales bajo LAA 2023)",
+      "Prevención de Fraude en Seguros de Salud (Tipologías, señales de alerta, auditoría médica y respuesta)",
+      "Prevención y Detección de Fraudes en la Industria de Seguros (Visión integral antifraude de la cadena de valor)",
+      "Microseguros (Productos inclusivos, distribución masiva y sostenibilidad)",
+      "Seguros Paramétricos (Índices, triggers y aplicaciones en agro, clima y catástrofes)",
+      "InsurTech y el Marco Normativo Venezolano (Innovación tecnológica bajo regulación vigente LAA 2023)",
+      "Gobierno Corporativo en el Sector Asegurador (Exigencias LAA 2023 y normas prudenciales SUDEASEG)"
+    ],
+    "corporateInCompany": [
+      { "area": "InsurTech & Tecnología", "programs": ["InsurTech: Transformación Digital en Seguros", "Tecnología Aplicada a Seguros", "Blockchain en Seguros"] },
+      { "area": "Inteligencia Artificial Aplicada", "programs": ["Inteligencia Artificial Aplicada a Seguros", "ChatGPT y OpenAI para el Trabajo", "Gemini Google para el Trabajo", "Claude (Anthropic) para el Trabajo", "Microsoft Copilot para el Trabajo"] },
+      { "area": "Fraude & Auditoría", "programs": ["Detección y Prevención del Fraude en Seguros", "Auditoría en el Sector Asegurador"] },
+      { "area": "Distribución & Clientes", "programs": ["Canales de Distribución en Seguros", "Experiencia del Cliente en Seguros", "Técnicas de Venta de Seguros"] },
+      { "area": "Productos & Gestión", "programs": ["Diseño y Gestión de Productos de Seguros", "Suscripción Técnica de Riesgos", "Gestión Integral de Siniestros"] },
+      { "area": "Gobierno, Talento & Cultura", "programs": ["Liderazgo en el Sector Asegurador", "Gestión del Talento en Seguros", "Gobierno Corporativo y Cumplimiento", "Cultura de Innovación Empresarial"] }
+    ],
+    "conferences": [
+      "Conferencias Magistrales (Congresos, cumbres y eventos corporativos en LATAM)",
+      "Charlas y Paneles Ejecutivos",
+      "Talleres Intensivos Prácticos",
+      "Webinars y Sesiones Virtuales para Equipos y Gremios"
+    ]
+  },
+  "kits": {
+    "url": "https://darwinquevedo.com/recursos/",
+    "guarantees": "Descarga inmediata vía Hotmart (tarjeta, PayPal y medios locales LATAM), archivos Excel/PDF editables (versiones Word bajo solicitud con comprobante), incluye 1 revisión experta personalizada de Darwin Quevedo en máximo 7 días hábiles (escribiendo a ceo@darwinquevedo.com), actualizaciones sin costo por 12 meses y garantía de reembolso de 7 días.",
+    "bundle": {
+      "id": "trilogia-esencial",
+      "title": "Paquete Trilogía Esencial: Antifraude + Auditoría + IA",
+      "priceUsd": 97,
+      "regularPriceUsd": 141,
+      "savings": "Más de 30% de ahorro (USD 44 menos)",
+      "includes": "Agrupa los 3 kits fundamentales: Kit de Prevención de Fraude (USD 37) + Toolkit de Auditoría Interna (USD 47) + Kit de Implementación de IA (USD 57), con sus 11 herramientas editables y los 3 vales de revisión experta personalizada.",
+      "pageUrl": "https://darwinquevedo.com/recursos/",
+      "buyUrl": "https://pay.hotmart.com/L106944914C"
+    },
+    "items": [
+      {
+        "id": "kit-antifraude",
+        "category": "Antifraude",
+        "title": "Kit de Prevención de Fraude en Seguros",
+        "priceUsd": 37,
+        "audience": "Gerentes de siniestros, auditores, analistas e investigadores",
+        "deliverables": "Manual Maestro Antifraude (6 pasos), Matriz de Riesgo en Excel (24 esquemas reales y 12 KPIs), Checklist de 74 banderas rojas por ramo y plantilla de informe con cadena de custodia.",
+        "topics": ["fraude", "antifraude", "siniestros", "banderas rojas", "investigacion"],
+        "pageUrl": "https://darwinquevedo.com/kit-prevencion-fraude/",
+        "buyUrl": "https://pay.hotmart.com/X106934777J"
+      },
+      {
+        "id": "kit-auditoria",
+        "category": "Auditoría",
+        "title": "Toolkit de Auditoría Interna para Aseguradoras",
+        "priceUsd": 47,
+        "audience": "Auditores internos, contralores y comités de auditoría",
+        "deliverables": "Manual de Auditoría Basada en Riesgo (Nuevas Normas Globales IIA), Programa Anual en Excel (30 procesos, semáforo y RACI), papeles de trabajo editables y checklist de 60 puntos de cumplimiento.",
+        "topics": ["auditoria", "control interno", "iia", "contraloria", "hallazgos"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#auditoria",
+        "buyUrl": "https://pay.hotmart.com/N106935001Q"
+      },
+      {
+        "id": "kit-ia",
+        "category": "Inteligencia Artificial",
+        "title": "Kit de Implementación de IA en Seguros",
+        "priceUsd": 57,
+        "audience": "Juntas directivas, ejecutivos y líderes de innovación",
+        "deliverables": "Manual Ejecutivo de IA (NIST, ISO 42001 y AI Act), Roadmap en Excel (20 casos de uso y 25 riesgos con controles), Calculadora de ROI en 3 escenarios y Política Modelo de Uso de IA.",
+        "topics": ["ia", "implementacion", "roadmap", "roi", "iso 42001", "politica ia", "junta directiva"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#inteligencia-artificial",
+        "buyUrl": "https://pay.hotmart.com/M106944806D"
+      },
+      {
+        "id": "kit-lcft",
+        "category": "Cumplimiento",
+        "title": "Kit de Prevención de Lavado de Dinero (LC/FT)",
+        "priceUsd": 47,
+        "audience": "Oficiales de cumplimiento, gerencias de riesgo y juntas directivas",
+        "deliverables": "Manual LC/FT basado en riesgo (GAFI, 12 tipologías en seguros), Matriz Excel con 28 factores y scoring automático, checklist de debida diligencia y los 10 errores sancionables.",
+        "topics": ["cumplimiento", "lavado", "lcft", "aml", "gafi", "oficial de cumplimiento", "debida diligencia"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#cumplimiento",
+        "buyUrl": "https://pay.hotmart.com/R106951286D"
+      },
+      {
+        "id": "kit-kpis",
+        "category": "Dirección",
+        "title": "Tablero Gerencial de KPIs para Aseguradoras",
+        "priceUsd": 57,
+        "audience": "Gerencias generales, técnicas, financieras y comités ejecutivos",
+        "deliverables": "Tablero en Excel con 14 KPIs automáticos (siniestralidad, ratio combinado, churn, resultado técnico) cargando solo 10 cifras al mes, más Manual de Indicadores y guía de presentación al directorio.",
+        "topics": ["kpi", "indicadores", "tablero", "gerencia", "siniestralidad", "ratio combinado", "finanzas"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#direccion",
+        "buyUrl": "https://pay.hotmart.com/Y106951362R"
+      },
+      {
+        "id": "kit-intermediario",
+        "category": "Comercial",
+        "title": "Kit del Intermediario de Seguros Moderno",
+        "priceUsd": 27,
+        "audience": "Corredores, productores, agentes y asesores de seguros",
+        "deliverables": "Guía de venta consultiva en 5 pasos (LinkedIn y WhatsApp, 8 objeciones resueltas), 6 guiones de cierre, Excel con calculadora de metas y pipeline comercial, más guía de IA para corredores.",
+        "topics": ["corredor", "intermediario", "ventas", "comercial", "prospeccion", "cartera", "productor"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#comercial",
+        "buyUrl": "https://pay.hotmart.com/B106951418D"
+      },
+      {
+        "id": "kit-siniestros",
+        "category": "Siniestros",
+        "title": "Kit de Gestión de Siniestros de Alto Desempeño",
+        "priceUsd": 47,
+        "audience": "Gerentes y analistas de siniestros, ajustadores y contralores técnicos",
+        "deliverables": "Manual de 7 etapas del siniestro, estructura de 5 elementos del rechazo defendible, 8 plantillas de comunicación al asegurado y Tablero Excel con semáforo de plazos legales, recuperos y alerta por ajustador.",
+        "topics": ["siniestros", "reclamos", "ajustadores", "rechazo", "indemnizacion", "recuperos"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#siniestros",
+        "buyUrl": "https://pay.hotmart.com/K106979377V"
+      },
+      {
+        "id": "kit-politicas",
+        "category": "Gobierno corporativo",
+        "title": "Biblioteca de Políticas Corporativas",
+        "priceUsd": 67,
+        "audience": "Cumplimiento, control interno, RRHH y gerencia general",
+        "deliverables": "10 políticas modelo listas para aplicar (ética, conflictos de interés, regalos, canal de denuncias, proveedores, datos personales, seguridad de la información, continuidad, redes sociales y trabajo remoto) con criterios de auditoría y Matriz Excel de control documental.",
+        "topics": ["politicas", "gobierno corporativo", "etica", "denuncias", "datos personales", "continuidad"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#gobierno-corporativo",
+        "buyUrl": "https://pay.hotmart.com/F106979460N"
+      },
+      {
+        "id": "kit-glosario",
+        "category": "Terminología",
+        "title": "Glosario Técnico Trilingüe del Seguro y el Reaseguro",
+        "priceUsd": 27,
+        "audience": "Profesionales que trabajan con slips de reaseguro, wordings internacionales y reportes a casa matriz",
+        "deliverables": "Más de 200 términos técnicos en español, inglés y portugués en 9 áreas (contrastados con IAIS, NIIF 17, Solvencia II, GAFI y SUSEP) con buscador funcional en Excel.",
+        "topics": ["glosario", "terminologia", "reaseguro", "ingles", "portugues", "slips", "niif 17"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#terminologia",
+        "buyUrl": "https://pay.hotmart.com/W106979513N"
+      },
+      {
+        "id": "kit-calculadoras",
+        "category": "Cálculo técnico",
+        "title": "Suite de Calculadoras Técnicas del Seguro",
+        "priceUsd": 97,
+        "audience": "Actuarios, suscriptores, gerentes técnicos y responsables de reservas",
+        "deliverables": "Reservas IBNR (triángulo 10 años, Chain Ladder y Bornhuetter-Ferguson), tarificación técnica (prima de riesgo y grossing up correcto), ratio combinado, retención/reaseguro (cuota parte y excedente) y análisis de sensibilidad.",
+        "topics": ["actuarial", "ibnr", "reservas", "tarificacion", "prima", "reaseguro", "chain ladder", "suscripcion"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#calculo-tecnico",
+        "buyUrl": "https://pay.hotmart.com/J106983867D"
+      },
+      {
+        "id": "kit-diagnostico-rrhh",
+        "category": "Recursos Humanos",
+        "title": "Diagnóstico de Capacitación en Nuevas Tecnologías e IA",
+        "priceUsd": 87,
+        "audience": "Gerentes de RRHH, responsables de formación y consultores organizacionales",
+        "deliverables": "Aplicación HTML de encuesta en navegador (gráficos radar en tiempo real, sin enviar datos a terceros), marco de 6 dominios y 32 competencias digitales/IA, motor Excel para 120 personas y plan automático de capacitación.",
+        "topics": ["rrhh", "talento", "capacitacion", "competencias", "brechas", "encuesta", "formacion"],
+        "pageUrl": "https://darwinquevedo.com/recursos/#recursos-humanos",
+        "buyUrl": "https://pay.hotmart.com/P107013287Y"
+      }
+    ]
+  },
+  "books": {
+    "url": "https://darwinquevedo.com/publicaciones/#libros",
+    "items": [
+      {
+        "id": "libro-indelegable",
+        "title": "IndelegAble IA",
+        "subtitle": "Lo que la inteligencia artificial nunca hará por ti: criterio, ética y liderazgo humano.",
+        "amazonUrl": "https://a.co/d/03yzE7zK"
+      },
+      {
+        "id": "libro-confiable",
+        "title": "ConfIAble",
+        "subtitle": "El seguro en la era de la inteligencia artificial: confianza, técnica y transformación del sector.",
+        "amazonUrl": "https://a.co/d/0ihTzNqf"
+      },
+      {
+        "id": "libro-verificable",
+        "title": "VerificAble",
+        "subtitle": "Cómo protegerte del fraude, la clonación de voz y las estafas en la era de la inteligencia artificial.",
+        "amazonUrl": "https://a.co/d/0arTi4rH"
+      }
+    ]
+  },
+  "fraudHub": {
+    "url": "https://darwinquevedo.com/fraude/",
+    "pillars": [
+      "Kit de Prevención de Fraude en Seguros (USD 37, descarga inmediata con 74 banderas rojas y matriz de 24 esquemas)",
+      "3 cursos en Udemy disponibles hoy: Fraude con Deepfakes e IA (NUEVO), Prevención y Detección de Fraude en Seguros y Prevención del Fraude Organizacional con Datos",
+      "Libro VerificAble en Amazon sobre fraude, clonación de voz y estafas con IA",
+      "Talleres In-Company y Consultoría Antifraude para aseguradoras, corredoras, clínicas y áreas de auditoría/siniestros en LATAM"
+    ]
+  },
+  "freeResources": [
+    { "title": "Actividades y Simuladores Interactivos", "url": "https://darwinquevedo.com/actividades/" },
+    { "title": "Autodiagnóstico: El Corredor Aumentado 2027", "url": "https://darwinquevedo.com/corredor-aumentado/" },
+    { "title": "Test: ¿Cuánto provecho le sacas a Gemini?", "url": "https://darwinquevedo.com/test-gemini/" },
+    { "title": "Test Diagnóstico: IA para la Gestión Gerencial en Seguros", "url": "https://darwinquevedo.com/test-ia-gestion-gerencial/" },
+    { "title": "Canal Oficial Radar IA y Seguros en Telegram (gratis)", "url": "https://darwinquevedo.com/canal-telegram/" },
+    { "title": "Newsletter Innovación · Sector Seguros en LinkedIn (+100 ediciones)", "url": "https://www.linkedin.com/newsletters/innovaci%C3%B3n-sector-seguros-7020806219002966016/" }
+  ]
+}
