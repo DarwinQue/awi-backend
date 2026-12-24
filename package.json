@@ -8,7 +8,9 @@
   },
   "scripts": {
     "start": "node server.js",
-    "test": "node --test test/server.test.js"
+    "test": "node --test test/server.test.js",
+    "sync:social:dry": "node scripts/sync-social-2027.mjs --dry-run",
+    "sync:social": "node scripts/sync-social-2027.mjs --apply"
   },
   "dependencies": {
     "@google/genai": "^1.0.1",

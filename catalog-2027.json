@@ -1,6 +1,6 @@
 {
   "version": "2027.1",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "owner": {
     "name": "Darwin Quevedo",
     "company": "Consultoría Empresarial DQ, C.A.",
@@ -14,10 +14,30 @@
     "contactUrl": "https://darwinquevedo.com/contacto/",
     "aboutUrl": "https://darwinquevedo.com/acerca/",
     "telegramUrl": "https://darwinquevedo.com/canal-telegram/",
+    "telegramDirectUrl": "https://t.me/darwinquevedo",
     "certificateVerifyUrl": "https://darwinquevedo.com/verificar-certificado/",
     "linkedinUrl": "https://www.linkedin.com/in/darwinquevedo/",
     "newsletterUrl": "https://www.linkedin.com/newsletters/innovaci%C3%B3n-sector-seguros-7020806219002966016/",
     "newsletterEditions": "100+",
+    "instagramUrl": "https://www.instagram.com/asesordarwinq/",
+    "threadsUrl": "https://www.threads.com/@asesordarwinq",
+    "xUrl": "https://x.com/asesordarwinq",
+    "youtubeUrl": "https://www.youtube.com/channel/UCJdn-R_5ODXGznR-jpZGgRw",
+    "tiktokUrl": "https://www.tiktok.com/@asesordarwinq",
+    "facebookUrl": "https://www.facebook.com/darwinquevedoq",
+    "elevacardsUrl": "https://elevacards.com/darwinquevedo",
+    "socialAccounts": [
+      { "platform": "LinkedIn", "handle": "in/darwinquevedo", "url": "https://www.linkedin.com/in/darwinquevedo/" },
+      { "platform": "Newsletter LinkedIn", "handle": "Innovación · Sector Seguros", "url": "https://www.linkedin.com/newsletters/innovaci%C3%B3n-sector-seguros-7020806219002966016/" },
+      { "platform": "YouTube", "handle": "Darwin Quevedo", "url": "https://www.youtube.com/channel/UCJdn-R_5ODXGznR-jpZGgRw" },
+      { "platform": "Instagram", "handle": "@asesordarwinq", "url": "https://www.instagram.com/asesordarwinq/" },
+      { "platform": "Threads", "handle": "@asesordarwinq", "url": "https://www.threads.com/@asesordarwinq" },
+      { "platform": "X", "handle": "@asesordarwinq", "url": "https://x.com/asesordarwinq" },
+      { "platform": "TikTok", "handle": "@asesordarwinq", "url": "https://www.tiktok.com/@asesordarwinq" },
+      { "platform": "Facebook", "handle": "darwinquevedoq", "url": "https://www.facebook.com/darwinquevedoq" },
+      { "platform": "Telegram", "handle": "@darwinquevedo", "url": "https://t.me/darwinquevedo" },
+      { "platform": "ElevaCards", "handle": "Tarjeta digital", "url": "https://elevacards.com/darwinquevedo" }
+    ],
     "credentials": [
       "Magíster en Gerencia Financiera, Licenciado en Administración y Diplomado en Gerencia de Seguros (Cum Laude)",
       "Formación especializada en prevención e investigación de fraude en el NICB (EE. UU.) y miembro de Auditool",

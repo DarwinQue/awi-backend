@@ -284,6 +284,18 @@ function answerFromCatalog(message, pageUrl = '/', catalog = defaultCatalog) {
     };
   }
 
+  if (
+    has(/\b(redes|redes sociales|youtube|instagram|tiktok|threads|twitter|facebook|linkedin|seguir|canales oficiales)\b/) ||
+    message.trim().toLowerCase() === 'x'
+  ) {
+    const o = catalog.owner;
+    return {
+      html: `Estas son las <b>redes y canales oficiales 2027</b> de Darwin Quevedo:<br>• <a href="${o.linkedinUrl}" target="_blank" rel="noopener"><b>LinkedIn</b></a> (in/darwinquevedo)<br>• <a href="${o.youtubeUrl}" target="_blank" rel="noopener"><b>YouTube</b></a> (Darwin Quevedo)<br>• <a href="${o.instagramUrl}" target="_blank" rel="noopener"><b>Instagram</b></a> (@asesordarwinq)<br>• <a href="${o.threadsUrl}" target="_blank" rel="noopener"><b>Threads</b></a> (@asesordarwinq)<br>• <a href="${o.xUrl}" target="_blank" rel="noopener"><b>X (Twitter)</b></a> (@asesordarwinq)<br>• <a href="${o.tiktokUrl}" target="_blank" rel="noopener"><b>TikTok</b></a> (@asesordarwinq)<br>• <a href="${o.facebookUrl}" target="_blank" rel="noopener"><b>Facebook</b></a> (darwinquevedoq)<br>• <a href="${o.telegramDirectUrl}" target="_blank" rel="noopener"><b>Telegram</b></a> (@darwinquevedo · Radar diario IA y seguros)`,
+      suggestions: ['Canal Radar IA en Telegram', 'Explorar cursos (39)', 'Agendar Google Meet'],
+      action: 'none'
+    };
+  }
+
   if (has(/\b(hola|buenas|saludos|quien eres|ayuda)\b/)) {
     return {
       html: '¡Hola! Soy <b>AWI 2.0</b>, el asesor virtual de Darwin Quevedo. Puedo recomendarte el programa ideal entre los <b>39 cursos</b> (8 disponibles hoy en Udemy y cohortes 2027), orientarte sobre los <b>11 kits descargables</b>, sus <b>3 libros en Amazon</b>, <b>consultoría corporativa</b> o agendarte una reunión por <b>Google Meet</b>. ¿Buscas algo para ti o para tu organización?',

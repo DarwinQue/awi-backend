@@ -114,4 +114,13 @@ Todos son de **pago único vía Hotmart** (tarjeta, PayPal y medios locales en L
 - **WhatsApp directo:** `+58 412-9384686` (`https://wa.me/584129384686`)
 - **Correo corporativo:** `ceo@darwinquevedo.com`
 - **Formulario web:** `https://darwinquevedo.com/contacto/`
-- **Redes:** LinkedIn (`https://www.linkedin.com/in/darwinquevedo/`), Instagram (`@asesordarwinq`), TikTok (`@darwinquevedo0`).
+- **Redes y canales oficiales 2027:**
+  - **LinkedIn:** `https://www.linkedin.com/in/darwinquevedo/` (Newsletter: `https://www.linkedin.com/newsletters/innovaci%C3%B3n-sector-seguros-7020806219002966016/`)
+  - **YouTube:** `https://www.youtube.com/channel/UCJdn-R_5ODXGznR-jpZGgRw`
+  - **Instagram:** `@asesordarwinq` (`https://www.instagram.com/asesordarwinq/`)
+  - **Threads:** `@asesordarwinq` (`https://www.threads.com/@asesordarwinq`)
+  - **X (Twitter):** `@asesordarwinq` (`https://x.com/asesordarwinq`)
+  - **TikTok:** `@asesordarwinq` (`https://www.tiktok.com/@asesordarwinq`)
+  - **Facebook:** `darwinquevedoq` (`https://www.facebook.com/darwinquevedoq`)
+  - **Canal de Telegram:** `@darwinquevedo` (`https://t.me/darwinquevedo` | `https://darwinquevedo.com/canal-telegram/`)
+  - **Tarjeta digital (ElevaCards):** `https://elevacards.com/darwinquevedo`
