@@ -20,22 +20,22 @@ const COPY_2027 = {
   youtubeChannelDescription: [
     'Canal oficial de Darwin Quevedo — CEO de Consultoría Empresarial DQ, C.A.',
     '',
-    'Más de 20 años de experiencia en finanzas, auditoría, gestión de riesgos, prevención de fraude, InsurTech e inteligencia artificial aplicada al sector asegurador y financiero en Latinoamérica.',
+    '+20 años en finanzas, auditoría, riesgos, antifraude, InsurTech e IA en seguros y finanzas (LATAM).',
     '',
-    'Qué encontrarás aquí (Edición 2027):',
-    '• Prevención y detección de fraude con IA y deepfakes',
-    '• IA aplicada a seguros, suscripción, siniestros y corretaje',
-    '• Auditoría estratégica, control interno y gobierno de IA',
-    '• InsurTech, tendencias y transformación digital en LATAM',
+    'Edición 2027:',
+    '• Fraude con IA y deepfakes: detección y prevención',
+    '• IA en seguros, suscripción, siniestros y corretaje',
+    '• Auditoría, control interno y gobierno de IA',
+    '• InsurTech y transformación digital',
     '',
-    'Recursos y formación oficial:',
-    '• 39 programas de formación (8 cursos disponibles hoy en Udemy): https://darwinquevedo.com/cursos/',
-    '• 11 kits profesionales editables + Paquete Trilogía Esencial: https://darwinquevedo.com/recursos/',
-    '• Soluciones Antifraude e IA: https://darwinquevedo.com/fraude/',
-    '• 3 libros en Amazon (IndelegAble IA · ConfIAble · VerificAble): https://darwinquevedo.com/publicaciones/#libros',
-    '• Canal Radar IA y Seguros en Telegram: https://t.me/darwinquevedo',
-    '• Consultoría y conferencias: https://darwinquevedo.com/servicios/',
-    '• Contacto directo: ceo@darwinquevedo.com | https://darwinquevedo.com/contacto/'
+    'Recursos oficiales:',
+    '• 39 programas (8 hoy en Udemy): https://darwinquevedo.com/cursos/',
+    '• 11 kits editables: https://darwinquevedo.com/recursos/',
+    '• Antifraude e IA: https://darwinquevedo.com/fraude/',
+    '• 3 libros (IndelegAble IA · ConfIAble · VerificAble): https://darwinquevedo.com/publicaciones/#libros',
+    '• Telegram Radar IA: https://t.me/darwinquevedo',
+    '• Consultoría: https://darwinquevedo.com/servicios/',
+    '• Contacto: ceo@darwinquevedo.com | https://darwinquevedo.com/contacto/'
   ].join('\n'),
   youtubeKeywords:
     '"darwin quevedo" "inteligencia artificial en seguros" "prevención de fraude" deepfakes insurtech auditoría "gestión de riesgos" "control interno" seguros latinoamérica sudeaseg',
@@ -239,6 +239,7 @@ async function syncYouTube({ apply, assetsDir }) {
     brandingSettings: {
       channel: {
         ...channel.brandingSettings?.channel,
+        defaultLanguage: channel.brandingSettings?.channel?.defaultLanguage || 'es',
         description: COPY_2027.youtubeChannelDescription,
         keywords: COPY_2027.youtubeKeywords
       },
